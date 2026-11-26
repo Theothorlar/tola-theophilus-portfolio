@@ -1,0 +1,22 @@
+PORTFOLIO UPDATE — NOVEMBER 2026
+
+This update preserves the existing website structure, navy-and-gold visual identity, professional portrait, service images, focus-area images, and genuine engagement photographs.
+
+Improvements:
+- Strengthened the homepage introduction and professional positioning for Nigerian and international audiences.
+- Clarified sign-language language pairs (English–ASL, English–NSL and NSL–ASL) and interpreting formats (in-person, remote video and over-the-phone), subject to assignment suitability.
+- Reworked the professional experience section to highlight more than five years of sign-language interpretation experience without inventing employment dates.
+- Replaced the outdated note about adding photographs with a clear explanation of selected and representative visuals.
+- Improved page sharing metadata and structured profile information.
+- Added keyboard-focus visibility and lazy loading for below-the-fold images.
+- Checked local image, stylesheet and script references; all local references resolve.
+
+PUBLISHING THE UPDATE
+1. Extract this ZIP on your computer.
+2. Open your GitHub repository: https://github.com/theothorlar/tola-theophilus-portfolio
+3. Choose Add file > Upload files.
+4. Upload the updated files and folders from this package, preserving their folder structure and replacing existing files when prompted.
+5. Commit the changes to the main branch.
+6. Wait for GitHub Pages to redeploy, then refresh https://theothorlar.github.io/tola-theophilus-portfolio/.
+
+The update is a prepared package; it does not change the live GitHub repository automatically.

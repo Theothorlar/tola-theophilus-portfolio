@@ -26,3 +26,20 @@
 
 .service-photo{display:block;width:calc(100% + 46px);height:142px;object-fit:cover;margin:-27px -23px 18px;border-radius:6px 6px 0 0}.service-card{overflow:hidden}.contact-method{display:flex;align-items:center;gap:14px}.contact-icon{width:42px;height:42px;flex:0 0 42px;border-radius:9px;display:grid;place-items:center;font-weight:800;font-size:20px}.email-icon{background:#f3e7d5;color:#9d7037}.linkedin-icon{background:#e1edf8;color:#0a66c2;font-family:Arial,sans-serif}.location-icon{background:#e9edf1;color:#142b49}.whatsapp-icon{background:#e0f4e7;color:#218c50}.contact-method .contact-label{margin-bottom:4px}.contact-method>div{min-width:0}
 @media(max-width:680px){.service-photo{width:calc(100% + 48px);margin:-24px -24px 18px;height:190px}}
+
+
+/* International-ready refinements: accessibility, clarity and responsive rhythm */
+:focus-visible{outline:3px solid #c9a45e;outline-offset:3px;border-radius:3px}
+.skip-link:focus{left:14px;top:10px;color:#142b49;box-shadow:0 4px 18px #142b4930}
+.site-nav a{white-space:nowrap}
+.hero-lead{max-width:650px}
+.experience-highlights{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px}
+.experience-highlights>div{background:#f5f7f9;border:1px solid #e5eaf0;border-radius:7px;padding:15px 13px;display:flex;flex-direction:column;gap:5px}
+.experience-highlights strong{font-family:'Playfair Display',Georgia,serif;font-size:17px;line-height:1.25;color:#142b49}
+.experience-highlights span{font-size:10px;line-height:1.55;color:#718093}
+.work-card-copy{min-height:150px}
+.work-card-copy>p:last-child{font-size:12px}
+.focus-card p,.service-card p{font-size:12px}
+.contact-value{line-height:1.6}
+@media(max-width:950px){.site-nav{gap:13px}.site-nav a{font-size:11px}.experience-highlights{grid-template-columns:1fr}}
+@media(max-width:680px){.site-nav a{font-size:13px}.experience-highlights{grid-template-columns:1fr}.experience-highlights>div{padding:13px 15px}.work-card-copy{min-height:0}}
